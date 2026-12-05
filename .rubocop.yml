@@ -1,19 +1,8 @@
-AllCops:
-  Include:
-    - '**/Rakefile'
-    - '**/Gemfile'
-    - '**/config.ru'
-  Exclude:
-    - 'db/**/*'
-    - 'config/**/*'
-    - 'script/**/*'
-    - 'bundle_bin/*'
-    - 'bin/*'
-Rails:
-  Enabled: true
-Style/AsciiComments:
-  Enabled: false
-Style/Documentation:
-  Enabled: false
-ClassAndModuleChildren:
-  Enabled: false
+# Omakase Ruby styling for Rails
+inherit_gem: { rubocop-rails-omakase: rubocop.yml }
+
+# Overwrite or add rules to create your own house style
+#
+# # Use `[a, [b, c]]` not `[ a, [ b, c ] ]`
+# Layout/SpaceInsideArrayLiteralBrackets:
+#   Enabled: false
